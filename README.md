@@ -10,7 +10,7 @@
 
 **12+ years** software engineering &nbsp;|&nbsp; **5+ years** Flutter &nbsp;|&nbsp; **25+ apps** shipped &nbsp;|&nbsp; **8 industry domains**
 
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-ehabragabb.web.app-00D9FF?style=for-the-badge)](https://ehabragabb.web.app/)
+[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-ehabragabb.web.app-C6E9CD?style=for-the-badge)](https://ehabragabb.web.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-EhabRagab99-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/EhabRagab99)
 [![Apps](https://img.shields.io/badge/📱_25+_Published-Apps_Portfolio-7C3AED?style=for-the-badge)](https://github.com/EhabRagab99/MyPublishedApps/blob/main/projects.md)
 [![Email](https://img.shields.io/badge/Email-ehabragab96@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ehabragab96@gmail.com)
@@ -51,7 +51,7 @@ class EhabRagab {
 
 **Architecture & State**
 
-![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-00D9FF?style=for-the-badge&logoColor=white)
+![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-00D9F?style=for-the-badge&logoColor=white)
 ![Bloc](https://img.shields.io/badge/Bloc/Cubit-7C3AED?style=for-the-badge&logoColor=white)
 ![SOLID](https://img.shields.io/badge/SOLID_Principles-F59E0B?style=for-the-badge&logoColor=white)
 ![GoRouter](https://img.shields.io/badge/GoRouter-10B981?style=for-the-badge&logoColor=white)
@@ -59,7 +59,7 @@ class EhabRagab {
 **Backend & Tools**
 
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![REST API](https://img.shields.io/badge/REST_API-00D9FF?style=for-the-badge&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-00D9xF?style=for-the-badge&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
@@ -121,18 +121,21 @@ class EhabRagab {
 
 I'm open to **Senior Flutter roles**, **Mobile Team Lead** positions, and **technical consulting** opportunities — remote or hybrid.
 
-[![Portfolio](https://img.shields.io/badge/🌐_ehabragab.com-Visit_Portfolio-00D9FF?style=for-the-badge)](https://ehabragab.com)
+[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-ehabragabb.web.app-C6E9CD?style=for-the-badge)](https://ehabragabb.web.app)
 &nbsp;
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/EhabRagab99)
 &nbsp;
 [![Email](https://img.shields.io/badge/Email-Send_Message-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ehabragab96@gmail.com)
 &nbsp;
+[![Contact](https://img.shields.io/badge/Contact-+20_100_99_23204-28D302?style=for-the-badge&logo=phone&logoColor=white)](+201009923204)
+&nbsp;
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-+20_111_366_2310-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/201113662310)
+
 
 *Cairo, Egypt 🇪🇬 · Available for remote & hybrid opportunities*
 
 </div>
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,100:00D9FF&height=80&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,100:C6E9CD&height=80&section=footer" width="100%"/>
 </div>
