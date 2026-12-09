@@ -34,7 +34,7 @@ Building production-grade iOS and Android applications for **9+ years** (**5+ ye
 ### Open Source & Recent Activity
 
 <!-- AUTO-ACTIVITY:START -->
-- Initialized automated daily GitHub activity feed.
+- **PR (Open)** [MaikuB/flutter_appauth#694](https://github.com/MaikuB/flutter_appauth/pull/694) — fix(android): refresh cached AuthorizationService when browser availability changes (2026-12-08)
 <!-- AUTO-ACTIVITY:END -->
 
 ---
@@ -44,10 +44,10 @@ Building production-grade iOS and Android applications for **9+ years** (**5+ ye
 <!-- AUTO-STATS:START -->
 | Metric | Value |
 |--------|-------|
-| Public Repositories | — |
-| Followers | — |
-| Public Pull Requests | — |
-| Last Synced | — |
+| Public Repositories | 22 |
+| Followers | 2 |
+| Public Pull Requests | 1 |
+| Last Synced | 2026-12-09 (UTC) |
 <!-- AUTO-STATS:END -->
 
 ---
